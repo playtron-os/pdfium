@@ -321,6 +321,7 @@ deps = {
         'version': Var('reclient_version'),
       }
     ],
+    'condition': '(checkout_x64 or (host_os == "mac" and host_cpu == "arm64"))',
     'dep_type': 'cipd',
   },
 
